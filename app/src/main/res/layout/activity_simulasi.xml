@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#ffffff">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Judul Simulasi -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Simulasi Praktik Kompetensi keahlian TJKT kelas XI"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Petunjuk Masukkan Konfigurasi IP -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Langkah: Masukkan konfigurasi IP"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- EditText untuk Masukkan IP Address -->
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="IP Address (192.168.1.10)" />
+
+        <!-- EditText untuk Masukkan Subnet Mask -->
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Subnet Mask (255.255.255.0)" />
+
+        <!-- EditText untuk Masukkan Default Gateway -->
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Default Gateway (192.168.1.1)" />
+
+        <!-- EditText untuk Masukkan Preferred DNS -->
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Preferred DNS (8.8.8.8)" />
+
+        <!-- Button untuk melakukan ping ke gateway -->
+        <Button
+            android:id="@+id/btnPing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ping ke Gateway"
+            android:layout_marginTop="12dp" />
+
+        <!-- Hasil ping -->
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:layout_marginTop="8dp"
+            android:textColor="#008000"
+            android:visibility="gone" />
+
+        <!-- Tombol untuk video (tetap ada) -->
+        <LinearLayout
+            android:id="@+id/videoButtonsLayout"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+            <!-- Video 1 -->
+            <Button
+                android:id="@+id/btnVideo1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Video 1" />
+            <!-- Video 2 -->
+            <Button
+                android:id="@+id/btnVideo2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Video 2" />
+            <!-- Video 3 -->
+            <Button
+                android:id="@+id/btnVideo3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Video 3" />
+            <!-- Video 4 -->
+            <Button
+                android:id="@+id/btnVideo4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Video 4" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

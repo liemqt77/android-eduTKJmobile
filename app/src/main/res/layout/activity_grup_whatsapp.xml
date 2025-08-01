@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Tombol Grup 1 -->
+    <Button
+        android:id="@+id/btnGrup1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grup 1" />
+
+    <!-- Tombol Grup 2 -->
+    <Button
+        android:id="@+id/btnGrup2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grup 2" />
+
+    <!-- Tombol Grup 3 -->
+    <Button
+        android:id="@+id/btnGrup3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grup 3" />
+
+    <!-- Tombol Grup 4 -->
+    <Button
+        android:id="@+id/btnGrup4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grup 4" />
+
+    <!-- Tombol Grup 5 -->
+    <Button
+        android:id="@+id/btnGrup5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grup 5" />
+
+    <!-- Tombol Grup 6 -->
+    <Button
+        android:id="@+id/btnGrup6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grup 6" />
+
+    <!-- Tombol Grup 7 -->
+    <Button
+        android:id="@+id/btnGrup7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grup 7" />
+</LinearLayout>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">EduTKJ Mobile</string>
+    <string name="navigation_drawer_open">Buka menu</string>
+    <string name="navigation_drawer_close">Tutup menu</string>
+    <string name="tentang_kami">Selamat datang di Aplikasi Media Pembelajaran TJKT SMK Negeri 04 Kalabahi.
+ Aplikasi ini dikembangkan sebagai bagian dari inovasi pembelajaran digital untuk mendukung
+ proses belajar siswa kelas XI pada Kompetensi Keahlian Teknik Jaringan Komputer dan
+ Telekomunikasi (TJKT) di SMK Negeri 04 Kalabahi.
+ Dengan memanfaatkan teknologi smartphone berbasis Android, aplikasi ini menyediakan berbagai
+ materi ajar, latihan soal, video pembelajaran, dan kuis interaktif yang dapat diakses kapan saja dan
+ di mana saja. Tujuan utama kami adalah untuk:- Membantu siswa memahami konsep jaringan komputer dan telekomunikasi secara lebih mudah
+ dan menarik.- Menyediakan media pembelajaran mandiri yang interaktif dan sesuai dengan kurikulum.- Mendukung guru dalam menyampaikan materi serta memberikan tugas secara digital dan efisien.
+ Materi dalam aplikasi ini meliputi beberapa mata pelajaran utama di kelas XI TJKT, antara lain:- Pemasangan dan Pengalamatan Jaringan- Instalasi dan Konfigurasi Jaringan- Administrasi Sistem Jaringan- Perangkat Keras Jaringan- Teknologi Jaringan Nirkabel
+ Kami percaya bahwa pembelajaran berbasis digital seperti ini dapat memberikan pengalaman
+ belajar yang lebih fleksibel, mandiri, dan menyenangkan bagi para siswa.
+ Aplikasi ini juga merupakan hasil dari penelitian dan pengembangan pendidikan yang dilakukan
+ untuk meningkatkan mutu pembelajaran berbasis teknologi di lingkungan SMK, khususnya di
+wilayah Kabupaten Alor.
+ Terima kasih telah menggunakan aplikasi ini. Semoga bermanfaat dan mendukung kesuksesan
+ belajar Anda</string>
+    <string name="tujuan_pengembang">Tujuan Pengembangan: Meningkatkan minat belajar siswa TJKT kelas XI SMK Negeri 04 Kalabahi melalui media digital. Membantu guru dalam menyampaikan materi secara lebih menarik dan efisien. Menyediakan sarana belajar mandiri bagi siswa, baik di dalam maupun di luar kelas Target Pengguna: Siswa TJKT kelas XI SMK Negeri 04 Kalabahi SMKN 4 Kalabahi Guru mata pelajaran kompetensi keahlian Teknik Jaringan Komputer dan Telekomunikasi umum yang ingin mempelajari dasar-dasar jaringan komputer</string>
+    <string name="tentang_pembuat">Sintikhe Ill adalah seorang mahasiswa yang berdomisili di daerah Bakuluka, Kecamatan Pantar, Kabupaten Alor, Provinsi Nusa Tenggara Timur (NTT). Beliau dapat dihubungi melalui alamat email Sintikheill7@gmail.com untuk keperluan akademik maupun profesional.
+
+Sebagai mahasiswa, Sintikhe sedang menempuh pendidikan tinggi untuk mengembangkan potensi diri dan mempersiapkan masa depan yang lebih baik. Lokasi tempat tinggalnya di Bakuluka mencerminkan latar belakang kehidupannya yang berasal dari wilayah Indonesia bagian timur, tepatnya di kepulauan Alor.</string>
+
+</resources>
